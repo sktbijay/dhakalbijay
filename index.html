@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Numerology - ज्योतिषीय अंक विज्ञान</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-moon"></i>
+                <span>Numerology</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">गृह</a></li>
+                <li><a href="#about">हाम्रो बारे</a></li>
+                <li><a href="#calculator">गणना</a></li>
+                <li><a href="#contact">सम्पर्क</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>तपाईंको <span class="highlight">भाग्य</span> संख्याको<br />गणना गर्नुहोस्</h1>
+                <p>जन्म मितिको आधारमा तपाईंको जीवनको मार्ग, व्यक्तित्व र भविष्यको बारेमा जान्नुहोस्।</p>
+                <a href="#calculator" class="btn-primary">
+                    <i class="fas fa-calculator"></i> अहिले गणना गर्नुहोस्
+                </a>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-star-of-life"></i>
+                <i class="fas fa-circle"></i>
+                <i class="fas fa-infinity"></i>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Numerology के हो ?</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>जन्म मिति विश्लेषण</h3>
+                    <p>तपाईंको जन्म मितिले तपाईंको जीवनको मूल उद्देश्य देखाउँछ।</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-user"></i>
+                    <h3>व्यक्तित्व अंक</h3>
+                    <p>तपाईंको नामको अक्षरले तपाईंको व्यक्तित्व निर्धारण गर्छ।</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>भविष्य मार्ग</h3>
+                    <p>संख्या विज्ञानले तपाईंको आउने दिनका सम्भावनाहरू देखाउँछ।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="calculator">
+        <div class="container">
+            <h2>🔢 आफ्नो भाग्यांक गणना गर्नुहोस्</h2>
+            <p>कृपया आफ्नो जन्म मिति र नाम भर्नुहोस्।</p>
+
+            <div class="calc-form">
+                <div class="form-group">
+                    <label><i class="fas fa-calendar-day"></i> जन्म मिति</label>
+                    <input type="date" id="birthDate" />
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-user-edit"></i> पूरा नाम</label>
+                    <input type="text" id="fullName" placeholder="जस्तै: राम प्रसाद" />
+                </div>
+                <button id="calculateBtn" class="btn-primary">
+                    <i class="fas fa-magic"></i> गणना गर्नुहोस्
+                </button>
+            </div>
+
+            <div id="result" class="result hidden">
+                <div class="result-card">
+                    <h3>📊 तपाईंको नतिजा</h3>
+                    <div class="result-grid">
+                        <div class="result-item">
+                            <span>मूल अंक (Life Path)</span>
+                            <strong id="lifePath">—</strong>
+                        </div>
+                        <div class="result-item">
+                            <span>भाग्यांक (Destiny)</span>
+                            <strong id="destinyNumber">—</strong>
+                        </div>
+                        <div class="result-item">
+                            <span>व्यक्तित्व अंक</span>
+                            <strong id="personalityNumber">—</strong>
+                        </div>
+                    </div>
+                    <div class="result-description" id="description">
+                        तपाईंको नतिजा यहाँ देखिनेछ।
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>सम्पर्क गर्नुहोस्</h2>
+            <p>Numerology को बारेमा थप जान्न चाहनुहुन्छ ? हामीलाई सम्पर्क गर्नुहोस्।</p>
+            <div class="contact-info">
+                <div>
+                    <i class="fas fa-phone"></i>
+                    <span><strong>९७०५१५५३००३</strong></span>
+                </div>
+                <div>
+                    <i class="fas fa-envelope"></i>
+                    <span>numerologist@example.com</span>
+                </div>
+                <div>
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>नेपाल</span>
+                </div>
+            </div>
+            <div class="call-btn-wrapper">
+                <a href="tel:97051553003" class="btn-call">
+                    <i class="fas fa-phone-alt"></i> अहिले कल गर्नुहोस्
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Numerologist. सबै अधिकार सुरक्षित।</p>
+            <p style="font-size: 14px; color: #6c6c8a; margin-top: 5px;">
+                <i class="fas fa-phone"></i> ९७०५१५५३००३
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
